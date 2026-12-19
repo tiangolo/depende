@@ -4,6 +4,7 @@
 
 ### Internal
 
+* 🔨 Get rid of `pull_request_target` trigger in GH workflows. PR [#76](https://github.com/tiangolo/depende/pull/76) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 🔧 Publish coverage reports with Artifact Viewer. PR [#75](https://github.com/tiangolo/depende/pull/75) by [@tiangolo](https://github.com/tiangolo).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#73](https://github.com/tiangolo/depende/pull/73) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 👷 Remove the dependency guard workflow. PR [#74](https://github.com/tiangolo/depende/pull/74) by [@tiangolo](https://github.com/tiangolo).
