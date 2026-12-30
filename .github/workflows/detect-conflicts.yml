@@ -1,8 +1,8 @@
 name: "Conflict detector"
 on:
   push:
-  pull_request_target: # zizmor: ignore[dangerous-triggers]
-    types: [synchronize]
+  schedule:
+    - cron: "17 04 * * *"
 
 permissions: {}
 
@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Check if PRs have merge conflicts
-        uses: eps1lon/actions-label-merge-conflict@1df065ebe6e3310545d4f4c4e862e43bdca146f0 # v3.0.3
+        uses: eps1lon/actions-label-merge-conflict@v3.1.0
         with:
           dirtyLabel: "conflicts"
           repoToken: "${{ secrets.GITHUB_TOKEN }}"
