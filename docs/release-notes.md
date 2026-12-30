@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆ Bump https://github.com/crate-ci/typos from v1.48.0 to 1.51.1 in the pre-commit group across 1 directory. PR [#57](https://github.com/tiangolo/depende/pull/57) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 🔒 Generate attestations for PyPI releases. PR [#77](https://github.com/tiangolo/depende/pull/77) by [@tiangolo](https://github.com/tiangolo).
 * 🔨 Get rid of `pull_request_target` trigger in GH workflows. PR [#76](https://github.com/tiangolo/depende/pull/76) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 🔧 Publish coverage reports with Artifact Viewer. PR [#75](https://github.com/tiangolo/depende/pull/75) by [@tiangolo](https://github.com/tiangolo).
