@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group with 2 updates. PR [#78](https://github.com/tiangolo/depende/pull/78) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Update uv-build requirement from <0.10.0,>=0.9.11 to >=0.9.11,<0.12.0 in the python-packages group across 1 directory. PR [#29](https://github.com/tiangolo/depende/pull/29) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump https://github.com/crate-ci/typos from v1.48.0 to 1.51.1 in the pre-commit group across 1 directory. PR [#57](https://github.com/tiangolo/depende/pull/57) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 🔒 Generate attestations for PyPI releases. PR [#77](https://github.com/tiangolo/depende/pull/77) by [@tiangolo](https://github.com/tiangolo).
